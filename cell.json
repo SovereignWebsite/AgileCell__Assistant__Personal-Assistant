@@ -1,0 +1,18 @@
+{
+  "cell": "AgileCell__Assistant__Personal-Assistant",
+  "title": "Personal Assistant",
+  "topic": "assistant",
+  "name": "personal-assistant",
+  "address": "https://sovereignwebsite.github.io/AgileCell__Assistant__Personal-Assistant",
+  "description": "The personal assistant cell: its board, backlog, decisions and pages. No private details of anyone are published here.",
+  "lead": "cl-8.personal-assistant@dinis",
+  "maintainer": "conductor.c@SovereignWebsite.dinis",
+  "members": [],
+  "status": "forming",
+  "started": "",
+  "ends": "",
+  "outputs": {
+    "video": "GitHub Releases of this repository, one per approved version",
+    "working_media": "sgit vault (not git)"
+  }
+}
